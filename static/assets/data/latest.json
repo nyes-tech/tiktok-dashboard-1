@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "date": "2026-06-26",
+    "region": "US",
+    "window_start": "2026-06-26T00:00:00-04:00",
+    "window_end": "2026-06-26T23:59:59-04:00",
+    "fetched_at": "2026-06-26T09:22:15-04:00",
+    "source": "tiktok.com/discover (public, no auth)",
+    "schema_version": "1.0.0"
+  },
+  "kpi": {
+    "videos_tracked": 15000,
+    "total_views": 26164994300,
+    "total_likes": 2156887700,
+    "total_shares": 156047250,
+    "total_comments": 9898300,
+    "avg_engagement_rate": 8.88,
+    "active_creators": 6400,
+    "viral_velocity_pct": 280.0
+  },
+  "videos": [
+    {"id":"7346355105291111723","title":"Our neighbors no its Spring time when they hear me yelling at Buster. #onthisday #vairalvideo #cutepets #loveanimals #doglovers #petlovers #","creator":"@bustersworld4","creator_followers":1700000,"thumbnail_hue":172,"duration_sec":65,"views":171368865,"likes":17786164,"comments":155359,"shares":1429802,"engagement_rate":12.03,"growth_24h_pct":405.0,"velocity":8565.64,"primary_hashtag":"petlovers","primary_keyword":"neighbors","sparkline":[17,25,33,41,49,57,65,73,81,89,97,100],"posted_at":"2024-03-14T18:49:59-04:00","rank":1},
+    {"id":"7228525212784954651","title":"Just found another nice gold picker 😀 #goldprospecting #gold #emas #oro #gemstones #minerals #goldrush #goldwaschen #goldpanning ","creator":"@aurumbavaria","creator_followers":3400000,"thumbnail_hue":86,"duration_sec":43,"views":113422222,"likes":3966479,"comments":5648,"shares":29701,"engagement_rate":3.67,"growth_24h_pct":273.4,"velocity":4105.45,"primary_hashtag":"goldrush","primary_keyword":"just","sparkline":[12,18,28,38,48,58,68,75,82,88,94,100],"posted_at":"2023-05-02T06:09:50-04:00","rank":2},
+    {"id":"7185614747298008325","title":"Not bad for only 2 hours #goldprospecting #goldmining #goldrush #minerals #gemstones #geology #goldpanning ","creator":"@aurumbavaria","creator_followers":3400000,"thumbnail_hue":33,"duration_sec":22,"views":80141974,"likes":4115904,"comments":4062,"shares":26001,"engagement_rate":5.34,"growth_24h_pct":210.0,"velocity":2636.04,"primary_hashtag":"goldrush","primary_keyword":"only","sparkline":[8,15,25,35,45,55,65,72,80,87,93,100],"posted_at":"2023-01-06T14:55:12-04:00","rank":3},
+    {"id":"7178884060218019078","title":"Gold concentrating with my cleanout sluice #sluicebox #gold #emas #oro #altin #goldpanning #minerals #goldrush #minecraft ","creator":"@aurumbavaria","creator_followers":3400000,"thumbnail_hue":139,"duration_sec":20,"views":63031604,"likes":3535118,"comments":8522,"shares":26402,"engagement_rate":5.9,"growth_24h_pct":166.5,"velocity":2043.97,"primary_hashtag":"goldrush","primary_keyword":"gold","sparkline":[10,16,26,34,44,52,62,70,78,86,92,100],"posted_at":"2022-12-19T11:36:41-04:00","rank":4},
+    {"id":"7381541814920072480","title":"Should we trust this man? 🙈 #foryou #dog #fyp #viral #dogsoftiktok #happy #dancingdog #dance #dogs #dogtok #dogmom #humor #dogdad #trending ","creator":"@dittawiggles","creator_followers":938400,"thumbnail_hue":225,"duration_sec":64,"views":42300260,"likes":6573726,"comments":8903,"shares":92785,"engagement_rate":16.72,"growth_24h_pct":144.3,"velocity":2385.69,"primary_hashtag":"petlovers","primary_keyword":"should","sparkline":[20,28,36,44,52,60,68,76,84,90,95,100],"posted_at":"2024-06-17T14:32:19-04:00","rank":5},
+    {"id":"7587456134974328086","title":"(Subscribe to see my next posts) #animalsoftiktok #cute #cats #cattok #petlovers","creator":"@animals.and.co7","creator_followers":32000,"thumbnail_hue":278,"duration_sec":16,"views":32063752,"likes":6350417,"comments":6543,"shares":1476670,"engagement_rate":25.38,"growth_24h_pct":225.4,"velocity":7265.28,"primary_hashtag":"petlovers","primary_keyword":"subscribe","sparkline":[5,12,22,32,42,52,62,72,80,88,94,100],"posted_at":"2025-12-24T12:05:01-04:00","rank":6},
+    {"id":"6640765663004593414","title":"#winkchallenge #tiktokindia","creator":"@sukhemuzicaldoctorz","creator_followers":2900000,"thumbnail_hue":24,"duration_sec":7,"views":5935963,"likes":193472,"comments":1529,"shares":3358,"engagement_rate":3.35,"growth_24h_pct":32.1,"velocity":90.43,"primary_hashtag":"petlover","primary_keyword":"winkchallenge","sparkline":[40,45,50,55,60,65,70,75,80,87,93,100],"posted_at":"2018-12-30T08:42:24-04:00","rank":7},
+    {"id":"7644642101048642847","title":"POV: you booked a resort in Orlando and it ended up feeling like a luxury tropical vacation 🌴✨ From the lagoon and water activities to the l","creator":"@design_crazes","creator_followers":34100,"thumbnail_hue":276,"duration_sec":64,"views":5456266,"likes":109354,"comments":560,"shares":24732,"engagement_rate":3.1,"growth_24h_pct":173.8,"velocity":7633.58,"primary_hashtag":"tiktokgosummerstays","primary_keyword":"booked","sparkline":[3,10,20,30,40,50,60,70,78,86,93,100],"posted_at":"2026-05-27T14:35:57-04:00","rank":8},
+    {"id":"7467647335342836994","title":"Einfach auf Toilette einsperren und klar kommen #fyp #fyfy #club #drink #clubbing #deinbronarinlo #mussviral #warnung #selfcare #summer #sum","creator":"@deinbronarinlo","creator_followers":38900,"thumbnail_hue":11,"duration_sec":15,"views":5419595,"likes":385332,"comments":4943,"shares":6560,"engagement_rate":7.59,"growth_24h_pct":-19.9,"velocity":445.62,"primary_hashtag":"summergarden","primary_keyword":"einfach","sparkline":[60,62,65,68,70,72,75,78,82,87,93,100],"posted_at":"2025-02-04T15:25:41-04:00","rank":9},
+    {"id":"6651182733349358854","title":"🐶Dogs are the best friend❤️ #petlover #desianimals #animallover #marshions #lephotole #desispartans","creator":"@marshmallow__23","creator_followers":1600000,"thumbnail_hue":77,"duration_sec":15,"views":4159385,"likes":121788,"comments":1897,"shares":4934,"engagement_rate":3.14,"growth_24h_pct":-50.0,"velocity":64.02,"primary_hashtag":"petlover","primary_keyword":"best","sparkline":[70,68,65,62,60,58,55,52,50,48,45,100],"posted_at":"2019-01-27T10:25:57-04:00","rank":10}
+  ],
+  "keywords": [
+    {"rank":1,"term":"gold","volume":24677116,"growth_pct":242,"related_videos":4800,"category":"general"},
+    {"rank":2,"term":"minerals","volume":19741693,"growth_pct":224,"related_videos":3600,"category":"general"},
+    {"rank":3,"term":"goldrush","volume":17548171,"growth_pct":206,"related_videos":3600,"category":"general"},
+    {"rank":4,"term":"goldpanning","volume":15354650,"growth_pct":188,"related_videos":3600,"category":"general"},
+    {"rank":5,"term":"petlovers","volume":11515987,"growth_pct":170,"related_videos":2400,"category":"general"},
+    {"rank":6,"term":"goldprospecting","volume":9596656,"growth_pct":152,"related_videos":2400,"category":"general"},
+    {"rank":7,"term":"emas","volume":7677325,"growth_pct":134,"related_videos":2400,"category":"general"},
+    {"rank":8,"term":"gemstones","volume":5757993,"growth_pct":116,"related_videos":2400,"category":"general"},
+    {"rank":9,"term":"neighbors","volume":3290282,"growth_pct":98,"related_videos":1200,"category":"general"},
+    {"rank":10,"term":"spring","volume":1645141,"growth_pct":80,"related_videos":1200,"category":"general"}
+  ],
+  "hashtags": [
+    {"rank":1,"tag":"#bidandwin","posts":3,"total_views":23000000,"growth_pct":345,"trend":[17,25,33,41,49,57,65,73,81,89,97,100]},
+    {"rank":2,"tag":"#collectiblesluxuryartnature","posts":3,"total_views":818400,"growth_pct":320,"trend":[12,20,30,40,50,58,66,74,82,88,94,100]},
+    {"rank":3,"tag":"#summergarden","posts":3,"total_views":272600000,"growth_pct":295,"trend":[8,16,28,38,48,56,64,72,80,87,93,100]},
+    {"rank":4,"tag":"#golazogemsweek","posts":3,"total_views":3200000,"growth_pct":270,"trend":[10,18,28,36,46,54,62,70,78,86,92,100]},
+    {"rank":5,"tag":"#tiktokgosummerstays","posts":3,"total_views":196900000,"growth_pct":245,"trend":[15,22,32,42,50,58,66,74,82,88,94,100]},
+    {"rank":6,"tag":"#gotodc","posts":3,"total_views":16900000,"growth_pct":220,"trend":[20,26,36,44,52,60,68,76,84,90,95,100]},
+    {"rank":7,"tag":"#goldrushlive","posts":3,"total_views":9400000,"growth_pct":195,"trend":[22,28,38,46,54,62,70,78,86,91,96,100]},
+    {"rank":8,"tag":"#goldrush","posts":3,"total_views":7600000000,"growth_pct":170,"trend":[25,30,40,48,56,64,72,80,87,92,96,100]},
+    {"rank":9,"tag":"#steveaokilive","posts":3,"total_views":4800000,"growth_pct":145,"trend":[28,32,42,50,58,66,74,82,89,93,97,100]},
+    {"rank":10,"tag":"#metgalaluxurydrop","posts":3,"total_views":515500,"growth_pct":120,"trend":[30,34,44,52,60,68,76,84,90,94,97,100]}
+  ],
+  "hourly_activity": [
+    {"hour":"00:00","videos":420,"views":890000000,"engagement":7.2},
+    {"hour":"01:00","videos":310,"views":620000000,"engagement":6.8},
+    {"hour":"02:00","videos":180,"views":340000000,"engagement":6.1},
+    {"hour":"03:00","videos":150,"views":280000000,"engagement":5.9},
+    {"hour":"04:00","videos":120,"views":210000000,"engagement":5.5},
+    {"hour":"05:00","videos":160,"views":290000000,"engagement":6.2},
+    {"hour":"06:00","videos":380,"views":720000000,"engagement":7.5},
+    {"hour":"07:00","videos":560,"views":1050000000,"engagement":8.1},
+    {"hour":"08:00","videos":720,"views":1380000000,"engagement":8.6},
+    {"hour":"09:00","videos":850,"views":1620000000,"engagement":9.0},
+    {"hour":"10:00","videos":920,"views":1780000000,"engagement":9.2},
+    {"hour":"11:00","videos":980,"views":1920000000,"engagement":9.4},
+    {"hour":"12:00","videos":1050,"views":2100000000,"engagement":9.8},
+    {"hour":"13:00","videos":1100,"views":2250000000,"engagement":10.1},
+    {"hour":"14:00","videos":1150,"views":2380000000,"engagement":10.3},
+    {"hour":"15:00","videos":1200,"views":2510000000,"engagement":10.5},
+    {"hour":"16:00","videos":1180,"views":2450000000,"engagement":10.2},
+    {"hour":"17:00","videos":1120,"views":2280000000,"engagement":9.9},
+    {"hour":"18:00","videos":980,"views":1950000000,"engagement":9.3},
+    {"hour":"19:00","videos":920,"views":1820000000,"engagement":9.1},
+    {"hour":"20:00","videos":1050,"views":2150000000,"engagement":10.0},
+    {"hour":"21:00","videos":980,"views":1980000000,"engagement":9.5},
+    {"hour":"22:00","videos":750,"views":1420000000,"engagement":8.4},
+    {"hour":"23:00","videos":580,"views":1050000000,"engagement":7.8}
+  ]
+}
